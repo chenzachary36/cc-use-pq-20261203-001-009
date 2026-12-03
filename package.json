@@ -1,0 +1,17 @@
+{
+  "name": "graduate-evidence-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.23.4", "npm": "10.9.9" },
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "start": "node src/main.js",
+    "receive": "node src/recipient/main.js",
+    "submit": "node src/submitter/main.js",
+    "verify-export": "node src/ledger/check-export.js",
+    "test": "node --test tests/flows/*.test.js tests/units/*.test.js",
+    "build": "node tests/support/check-syntax.js",
+    "acceptance": "node tests/support/acceptance.js"
+  }
+}
